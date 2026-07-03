@@ -5,7 +5,7 @@ venv/
 __pycache__/
 *.pyc
 
-# RSA Keys
+# RSA Private Key
 keys/private.pem
 
 # VS Code
