@@ -69,7 +69,27 @@ venv\Scripts\activate
 
 pip install -r requirements.txt
 ```
+## 📸 Screenshots
 
+### Main Menu
+
+![Main Menu](screenshots/main-menu.png)
+
+### AES Encryption
+
+![AES](screenshots/aes-output.png)
+
+### RSA Encryption
+
+![RSA](screenshots/rsa-output.png)
+
+### SHA-256 Hash
+
+![SHA256](screenshots/sha256-output.png)
+
+### Password Hashing
+
+![Password Hashing](screenshots/password-hash.png)
 ---
 
 ## 🎯 Learning Outcomes
