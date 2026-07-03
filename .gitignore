@@ -1,0 +1,16 @@
+# Virtual Environment
+venv/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# RSA Keys
+keys/private.pem
+
+# VS Code
+.vscode/
+
+# OS Files
+.DS_Store
+Thumbs.db
